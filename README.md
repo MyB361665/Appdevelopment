@@ -1,2 +1,2 @@
 # Appdevelopment
-for school purposes
+SCARY MOVIE SERIES AND CRAZY MOVIE SERIES
